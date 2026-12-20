@@ -1,0 +1,6 @@
+﻿run_id,method,dataset,input_frames,scope,file
+20261219T143729_825612Z_d1_cont_l,L,H1 / D1,1183,D1 十轮基线,D1/summary.csv
+20261219T143729_838670Z_d1_cont_v,V,H1 / D1,1183,D1 十轮基线,D1/summary.csv
+20261219T151207_932018Z_d1gate_b_strong,B,H1 / D1,1183,D1 十轮基线,D1/summary.csv
+20261220T074352_777780Z_ext0_x1_1183,X1,H1 / D1,1183,D1 十轮基线,D1/summary.csv
+20261220T074352_806778Z_ext0_x2_1183,X2,H1 / D1,1183,D1 十轮基线,D1/summary.csv

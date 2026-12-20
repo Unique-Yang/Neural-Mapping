@@ -1,0 +1,122 @@
+[
+  {
+    "name": "05_del_seat1",
+    "roi": "seat1",
+    "phase": 5,
+    "through": 9,
+    "sign": "del",
+    "surface": 2622,
+    "eligible": 1255,
+    "observed": 1255,
+    "unobserved": 0,
+    "observed_first_round": 1255
+  },
+  {
+    "name": "05_add_seat5",
+    "roi": "seat5",
+    "phase": 5,
+    "through": 8,
+    "sign": "add",
+    "surface": 2648,
+    "eligible": 2648,
+    "observed": 1684,
+    "unobserved": 964,
+    "observed_first_round": 1268
+  },
+  {
+    "name": "06_del_table1",
+    "roi": "table1",
+    "phase": 6,
+    "through": 8,
+    "sign": "del",
+    "surface": 5492,
+    "eligible": 2851,
+    "observed": 2851,
+    "unobserved": 0,
+    "observed_first_round": 2851
+  },
+  {
+    "name": "07_add_parcel7",
+    "roi": "parcel7",
+    "phase": 7,
+    "through": 9,
+    "sign": "add",
+    "surface": 2532,
+    "eligible": 2532,
+    "observed": 1145,
+    "unobserved": 1387,
+    "observed_first_round": 1117
+  },
+  {
+    "name": "09_del_seat5",
+    "roi": "seat5",
+    "phase": 9,
+    "through": 10,
+    "sign": "del",
+    "surface": 2648,
+    "eligible": 1684,
+    "observed": 1653,
+    "unobserved": 31,
+    "observed_first_round": 1653
+  },
+  {
+    "name": "09_add_seat9",
+    "roi": "seat9",
+    "phase": 9,
+    "through": 9,
+    "sign": "add",
+    "surface": 2470,
+    "eligible": 2470,
+    "observed": 1325,
+    "unobserved": 1145,
+    "observed_first_round": 1325
+  },
+  {
+    "name": "09_add_table1",
+    "roi": "table1",
+    "phase": 9,
+    "through": 10,
+    "sign": "add",
+    "surface": 5492,
+    "eligible": 5492,
+    "observed": 2130,
+    "unobserved": 3362,
+    "observed_first_round": 331
+  },
+  {
+    "name": "10_add_seat1",
+    "roi": "seat1",
+    "phase": 10,
+    "through": 10,
+    "sign": "add",
+    "surface": 2622,
+    "eligible": 2432,
+    "observed": 1062,
+    "unobserved": 1370,
+    "observed_first_round": 1062
+  },
+  {
+    "name": "10_del_seat9",
+    "roi": "seat9",
+    "phase": 10,
+    "through": 10,
+    "sign": "del",
+    "surface": 2470,
+    "eligible": 1234,
+    "observed": 1214,
+    "unobserved": 20,
+    "observed_first_round": 1214
+  },
+  {
+    "name": "10_del_parcel7",
+    "roi": "parcel7",
+    "phase": 10,
+    "through": 10,
+    "sign": "del",
+    "surface": 2532,
+    "eligible": 1145,
+    "observed": 1145,
+    "unobserved": 0,
+    "observed_first_round": 1145
+  }
+]

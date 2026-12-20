@@ -1,0 +1,5 @@
+# Preserve the bytes covered by SHA256SUMS on every operating system.
+* -text
+*.npz binary
+*.docx binary
+

@@ -1,0 +1,227 @@
+{
+  "L": {
+    "run_id": "20261219T143729_825612Z_d1_cont_l",
+    "config_sha256": "72c2b386661934777c7497af32c72c75d58c7cd128f746edf321775e4b099f62",
+    "paired_input_sha256": "b9b918d68a06cb4283f471531910b6b0c58222e90ee908a3e0f29c498f145fb4",
+    "settings": {
+      "params": {
+        "seed": 42,
+        "track_on": false,
+        "pgo_on": false,
+        "deskew": false,
+        "wandb_vis_on": false,
+        "dynamic_filter_on": false,
+        "silence": true,
+        "voxel_size_m": 0.15,
+        "min_range": 0.45,
+        "max_range": 12,
+        "local_map_radius": 15,
+        "buffer_size": 4000003,
+        "bs": 2048,
+        "bs_new_sample": 512,
+        "pool_capacity": 400000,
+        "pool_filter_freq": 2,
+        "surface_sample_range_m": 0.12,
+        "sigma_sigmoid_m": 0.05,
+        "free_sample_end_dist_m": 0.45,
+        "num_nei_cells": 2,
+        "iters": 10,
+        "init_iter_ratio": 12,
+        "freeze_after_frame": 40,
+        "adaptive_iters": false,
+        "from_sample_points": true
+      },
+      "commit": "e2b7fbf328e5fac1d638e217d70a69cbe9f30a52"
+    },
+    "raw_map_sha256": [
+      "36fb0720ef743797172e7b5ea3f5e5d113d997b9f18b4872e4566e03944faebe",
+      "c2457f1961a45171489cc626eb52cf513ed4dc75498b2e51e511c9fbee0c3f52",
+      "496210d778cc4bfda38ab258cb706610421d84f6c39a4d15d84ef93a45641c9c",
+      "57df56297ec96970322cc1481811834a456065258067761faa05f15385c9f87b",
+      "4c535ea43a0606f491f7a21db3fbc4f9d9a399cb7c30b377e785a616e6ff1b71",
+      "f38990ae91a19ad18a7e2bb9bb60ddd76e8f7bd6ab1e0b60dab12d4181afbd88",
+      "ba3cbb2204447e594df6f47daf72f68bdb5607e623fe85f83e726d0f369c471a",
+      "3fc6360878b2e4633c42da38df5ac61d73fdcdfeb5b71da0fd9b76cd4c96e513",
+      "0e053f8551c50a5af096d3263c2d6369e28dac44fca183f3feb88dcd1bdf0550",
+      "ce364463292e1e11da7800ebcd62340f3fa0680268c2a7dcd90977ce065ca7cb"
+    ]
+  },
+  "V": {
+    "run_id": "20261219T143729_838670Z_d1_cont_v",
+    "config_sha256": "2312cbb399e7297c75b3405d6bc3ac1879158def17f8e0830ef8dfa93869fc14",
+    "paired_input_sha256": "b9b918d68a06cb4283f471531910b6b0c58222e90ee908a3e0f29c498f145fb4",
+    "settings": {
+      "vdb": {
+        "voxel_size": 0.05,
+        "sdf_trunc": 0.15,
+        "space_carving": true
+      },
+      "vdb_version": "0.1.6",
+      "vdb_mesh": {
+        "fill_holes": false,
+        "min_weight": 1.0
+      },
+      "vdb_wheel_sha256": "01d5858fdd2dd1eb9a019345c0fe89ab5059dda0c853b729cb6e23d8dfd18d62"
+    },
+    "raw_map_sha256": [
+      "1e14c84620c04687684d07e65940ef6ce16e1d23e9b1553568a1d640fa893164",
+      "774d6678dfb4f38a0da3683aff328f8889c4924db374d3e6f0213ca8f3a45833",
+      "7908d74207ea0d81c5f2fdfd49a63a3d1ee38c1250f69453c762aeede536e3ee",
+      "1d6856d56f601e04b234692ea626515184df81ee0c25b812da64a6b32df9730e",
+      "10f07b4fe6e9b75d950919e9914eba116c1d5d40e45517fb6877d7dac3781210",
+      "e951b7133e98d8697c10a478d064493481ed36b5152201b3e05d25de1d503c8d",
+      "cb83821789bd9b09aede1b7aa684d0c9bcd000b1f341a5e98558426008bc983d",
+      "d122bbe3a866077916435d84199631f1c14f3653ab0ea4c8eafafebf6f19701c",
+      "a2e67c241f8c7e43ebbaca23fe96491cfbfb0067d3f06c4146ae3119f5c6842c",
+      "8f3f66cd0f210834de922e35280a83f9571f5891b072fbfeae3d8e33149e88e2"
+    ]
+  },
+  "B": {
+    "run_id": "20261219T151207_932018Z_d1gate_b_strong",
+    "config_sha256": "4a5c1d082b51ba094d82b6223dd4aedf76d92e97139cbc5bb5f33b461017c4cd",
+    "paired_input_sha256": "b9b918d68a06cb4283f471531910b6b0c58222e90ee908a3e0f29c498f145fb4",
+    "settings": {
+      "params": {
+        "seed": 42,
+        "track_on": false,
+        "pgo_on": false,
+        "deskew": false,
+        "wandb_vis_on": false,
+        "dynamic_filter_on": false,
+        "silence": true,
+        "voxel_size_m": 0.15,
+        "min_range": 0.45,
+        "max_range": 12,
+        "local_map_radius": 15,
+        "buffer_size": 4000003,
+        "bs": 2048,
+        "bs_new_sample": 512,
+        "pool_capacity": 400000,
+        "pool_filter_freq": 2,
+        "surface_sample_range_m": 0.12,
+        "sigma_sigmoid_m": 0.05,
+        "free_sample_end_dist_m": 0.45,
+        "num_nei_cells": 2,
+        "iters": 10,
+        "init_iter_ratio": 12,
+        "freeze_after_frame": 40,
+        "adaptive_iters": false,
+        "from_sample_points": true
+      },
+      "commit": "e2b7fbf328e5fac1d638e217d70a69cbe9f30a52",
+      "rule": {
+        "wait_ns": 500000000,
+        "depth_weight": 0.3333333333333333,
+        "agreement_m": 0.1,
+        "voxel_m": 0.1,
+        "depth_stride": 6,
+        "valid_depth_m": [
+          0.45,
+          12.0
+        ],
+        "conflict": "nearer",
+        "max_gap_ns": 250000000
+      },
+      "seed_weight": 0.5,
+      "initial_frames": 83
+    },
+    "raw_map_sha256": [
+      "8b3b1258ca2806a597cd747be55d1c933af9ddf052c1a807331bacd6fccf01da",
+      "51a09e4a8de5fe269ffb2e9ad278b52e760e65efe8829506a3219cfa21f17466",
+      "52e5ea295de95e1ba09ec4ffc26b45e5922738ba4b26beefc11b7fcd55478bf9",
+      "c8beff348eb8df0192b2fd542c0a1d84475c409cad99b4ce0201a19db8263ff6",
+      "005a036495335c953e1a3e67ea5ddf9df38bc7974f0ca0ec6dce7815475ab72f",
+      "5a6fdd64eee215147d8101b9b2d60670da68c1ce0c4a64debc106863a42f79bc",
+      "c26a84fdb643388470435b7307cb169400de36335a98b2e869564501d1ccec66",
+      "f27aef6fbd2af3f9a01b154c92a1051c6032d47977fbc9279c41c1b8f6bb1935",
+      "ff61b1c05b54cfc240e2452f6010397eb52698a8b409d13686bbf0ab09428e1e",
+      "edef6a73b60d9d60ee42be2fe3ee77b6ab1ccc0fa03398f3cd7d6414cc10e3e6"
+    ]
+  },
+  "X1": {
+    "run_id": "20261220T074352_777780Z_ext0_x1_1183",
+    "config_sha256": "c927e7ecb3e06f03328486838f12b0091e01e183f6f72bdb167c9c1ecb36f4e1",
+    "paired_input_sha256": "b9b918d68a06cb4283f471531910b6b0c58222e90ee908a3e0f29c498f145fb4",
+    "settings": {
+      "binary_hash": "ff983d72cec983ab965873e8ef3180345ee7afdeee3b8dac16f0103247072ef0",
+      "source_blind": true,
+      "source_type": "LiDAR + world poses",
+      "trajectory": "fixed",
+      "crop_m": [
+        0.45,
+        12.0
+      ],
+      "future_frames": false,
+      "units": "m",
+      "frame": "world",
+      "name": "DUFOMap",
+      "version": "1.1.1",
+      "license": "BSD-3-Clause",
+      "release": "https://pypi.org/project/dufomap/1.1.1/",
+      "repo": "https://github.com/KTH-RPL/dufomap",
+      "reference_head": "9e239ddd5995136e14f5212f33382a6ebc59e518",
+      "wheel_sha256": "231a6dcb013ec22e165ea6be989120147afd6ffc9b7022ebd40909e9825ebe67",
+      "build_commit": null,
+      "resolution": 0.1,
+      "d_s": 0.2,
+      "d_p": 2,
+      "num_threads": 1,
+      "hit_extension": true,
+      "ray_passthrough_hits": false,
+      "representative_m": 0.05,
+      "adaptation": "Accumulate world-frame endpoints by first return per 5 cm cell. At each readout call segment on the observed prefix only. No final propagation or clustering."
+    },
+    "raw_map_sha256": [
+      "d9af5f0da8608f1ffd1d3bede0b4d693cca10f22b734535b4f1666a4342ddeb9",
+      "79961ffa5d5c6bed445dd5a4cb52dfd7b9d6b621170abda834761f2b9102e5a1",
+      "fb5e3659150b2c075621acf2e00c3ce1f4687cfe2a90597e3f4a589b75fa4b8d",
+      "0526c3859319f12dd70f4c84d3336abe7e40cf6ee5c0fed43b4e43becfa94261",
+      "7ce77190e1ad09c56b69dd84edf292b0e5ccc78fcf61fe3165f2a4520017db74",
+      "c18b105c91b07e730d4425aa050d3a11e2b9f6ea9ba48c7f86d8337536db7063",
+      "5b845079dad18bcca08e10e499aac3a5453c5cdc44d4f8026d21b8c4d2994e4d",
+      "3762fadf9589644303378670425a3c3192d17f79dd5079a896ae3fac89ea4c7a",
+      "71f0114fd879f4bab0e3a2beedbe985f0cd6b4eee844e6ecd362a1d329428d0d",
+      "962761b8717c022b4a052cceeded9ee3ec51328cc73e0dccf40f77f63785a06f"
+    ]
+  },
+  "X2": {
+    "run_id": "20261220T074352_806778Z_ext0_x2_1183",
+    "config_sha256": "a504b6a791d524b4afc90741666e9afbe262cb374065896bb23eb945f9f0e24d",
+    "paired_input_sha256": "b9b918d68a06cb4283f471531910b6b0c58222e90ee908a3e0f29c498f145fb4",
+    "settings": {
+      "binary_hash": "6e975038a05721156d6f135bb5c2391e18f0d3a956332663742e582c35e92922",
+      "source_blind": true,
+      "source_type": "LiDAR + world poses",
+      "trajectory": "fixed",
+      "crop_m": [
+        0.45,
+        12.0
+      ],
+      "future_frames": false,
+      "units": "m",
+      "frame": "world",
+      "name": "OctoMap",
+      "version": "1.9.7",
+      "license": "BSD-3-Clause (core)",
+      "release": "1.9.7+dfsg-3",
+      "reference_tag": "v1.9.7",
+      "repo": "https://github.com/OctoMap/octomap",
+      "reference_head": "aa6372b87eaf7e89bb1c9421f61d58bd634477cb",
+      "resolution": 0.05,
+      "build_commit": null,
+      "adaptation": "Native insertPointCloud. Export all occupied leaf centers at base resolution. No tracking, semantic labels, decay or loop closure."
+    },
+    "raw_map_sha256": [
+      "f7f5f50b1c4e8774c31098ced09b89230c3af7b9caf619e4a553589fca7fb84d",
+      "43c3e662c2f0cbf71af3bc69cc29f46e9b7aa803bcf22714a093c4609bf2da2b",
+      "3c078e79b621b3f8d71df36315f084d45090f00de7ad73d72584888ef9887e42",
+      "a82658214afff9f2df4c80155ae037b8ac7afe684db18e406752406b546453a6",
+      "5bc8dde89b7370e77020b2f570ee66111cedd01a42027e73c844defc3751363d",
+      "5f4fe69e22e5a204ecc65031ebc2e061e99590964bb70447853c4d5baaee8c83",
+      "785ad70e01fb51e877fb042c16ccf336d88512c93070bac0bff89276807af503",
+      "8002cdfff6a6309ca74434bc10fb80956fcb0bacc87d0e3e4ef9212fdb22ca71",
+      "a784e1ee447fbf0b4661b0da5e901e07ac7aec59724a1608bf053fe34dbfbffc",
+      "94a448408480b27dff13e22e109d76c32040bb3de31693ea9ed5395a825a88f2"
+    ]
+  }
+}
